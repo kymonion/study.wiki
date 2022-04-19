@@ -13,6 +13,8 @@ Welcome to the study wiki!
 ### 용어 목록
 * 용어 1
 * 용어 2
- * 용어 2-1
+  * 용어 2-1
 # 문서 링크
- [Test](http://github.com/kymonion/study) 
+ [Test](http://github.com/kymonion/study)
+ [미생성 문서1](http://github.com/kymonion/study/wiki/미생성)
+ [[미생성 문서2]]
